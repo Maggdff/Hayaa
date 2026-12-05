@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">فاحص واجهات أندرويد برو</string>
+    <string name="service_description">يقرأ شجرة واجهة التطبيق الذي تختار فحصه فقط عند الضغط على التقاط. لا يقرأ كلمات المرور ولا يتجاوز الشاشات الآمنة ولا يرسل أي بيانات خارج الجهاز.</string>
+
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_apps">التطبيقات</string>
+    <string name="nav_inspector">الفاحص</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="acc_enabled">خدمة إمكانية الوصول مفعّلة</string>
+    <string name="acc_disabled">خدمة إمكانية الوصول غير مفعّلة</string>
+    <string name="acc_enable">تفعيل</string>
+    <string name="start_inspect">ابدأ الفحص</string>
+    <string name="start_inspect_hint">تظهر لوحة عائمة. انتقل إلى التطبيق المستهدف ثم اضغط التقاط أو تحديد.</string>
+    <string name="panel_ready">اللوحة العائمة جاهزة. افتح التطبيق الذي تريد فحصه.</string>
+    <string name="stat_captures">عمليات الفحص المحفوظة</string>
+    <string name="last_capture">آخر فحص</string>
+    <string name="no_captures">لا توجد عمليات فحص بعد</string>
+
+    <string name="apps_search">ابحث عن تطبيق</string>
+    <string name="apps_all">الكل</string>
+    <string name="apps_user">المستخدم</string>
+    <string name="apps_system">النظام</string>
+    <string name="apps_tip">اضغط على تطبيق لتشغيله مع لوحة الفحص. التطبيقات التي تمنع لقطات الشاشة (الشاشات الآمنة) تُفحص بدون لقطة ولا يتم تجاوز حمايتها.</string>
+
+    <string name="insp_empty">لم يتم اختيار فحص. ابدأ فحصاً من الرئيسية أو اختر واحداً من السجل.</string>
+    <string name="tab_preview">المعاينة</string>
+    <string name="tab_tree">الشجرة</string>
+    <string name="tab_details">التفاصيل</string>
+    <string name="show_boxes">إظهار حدود كل العناصر</string>
+    <string name="search_hint">ابحث بالنص أو ID أو الكلاس</string>
+    <string name="tap_to_select">اضغط على المعاينة لتحديد عنصر.</string>
+    <string name="select_first">حدّد عنصراً من المعاينة أو الشجرة.</string>
+    <string name="no_screenshot">لم تُحفظ لقطة شاشة لهذا الفحص</string>
+    <string name="screenshot_failed">لقطة الشاشة غير متاحة (شاشة آمنة أو تقييد زمني أو أندرويد 10 وما قبله)</string>
+    <string name="share_failed">فشل التصدير</string>
+
+    <string name="fmt_json">JSON</string>
+    <string name="fmt_xml">XML</string>
+    <string name="fmt_png">لقطة الشاشة (PNG)</string>
+    <string name="fmt_html">تقرير HTML</string>
+    <string name="fmt_flutter_json">مواصفات Flutter (JSON)</string>
+    <string name="fmt_flutter_dart">هيكل Flutter (Dart)</string>
+    <string name="fmt_report">تقرير تفصيلي (Markdown)</string>
+
+    <string name="hist_title">سجل عمليات الفحص</string>
+    <string name="compare">مقارنة</string>
+    <string name="elements">عنصر</string>
+
+    <string name="cmp_first">الشاشة الأولى</string>
+    <string name="cmp_second">الشاشة الثانية</string>
+    <string name="cmp_run">قارن</string>
+    <string name="cmp_added">مضاف</string>
+    <string name="cmp_removed">محذوف</string>
+    <string name="cmp_changed">متغيّر</string>
+    <string name="cmp_none">لا توجد اختلافات</string>
+    <string name="cmp_pick">اختر فحصاً</string>
+
+    <string name="set_title">إمكانية الوصول والإعدادات</string>
+    <string name="set_open_acc">فتح إعدادات إمكانية الوصول</string>
+    <string name="set_language">اللغة</string>
+    <string name="lang_system">النظام</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="set_privacy">الخصوصية</string>
+    <string name="privacy_text">• لا تغادر أي بيانات جهازك.\n• حقول كلمات المرور ومحتوى الحقول القابلة للتحرير لا يتم حفظها (تظهر كمحجوبة) ويتم تغطيتها في لقطات الشاشة.\n• لا يتم تجاوز الشاشات الآمنة (FLAG_SECURE).\n• تقرأ الخدمة الشاشة فقط عند الضغط على التقاط أو تحديد.</string>
+    <string name="set_limits">خصائص لا يوفرها أندرويد</string>
+    <string name="limits_text">لا تتيح إمكانية الوصول قراءة نوع الخط ووزنه، أو قيم الـ padding والـ margin، أو استدارة الزوايا، أو الظلال، أو التدرجات، أو مصادر الصور. الألوان تقديرية من لقطة الشاشة، والمسافات محسوبة من الحدود، وحجم الخط يتطلب أندرويد 13+. القيم غير المتاحة تُعرض دائماً كـ «غير متاح».</string>
+
+    <string name="consent_title">تفعيل إمكانية الوصول؟</string>
+    <string name="consent_body">يحتاج التطبيق إلى خدمة إمكانية الوصول لقراءة بنية واجهة التطبيق الذي تفحصه (الكلاس، ID، النص، الحدود…) ولالتقاط لقطة شاشة على أندرويد 11+. تبقى البيانات على جهازك ويمكنك إيقاف الخدمة في أي وقت. هل تريد المتابعة إلى إعدادات أندرويد؟</string>
+    <string name="consent_continue">متابعة</string>
+    <string name="cancel">إلغاء</string>
+
+    <string name="panel_capture">التقاط</string>
+    <string name="panel_pick">تحديد</string>
+    <string name="panel_close">✕</string>
+    <string name="panel_done">تم</string>
+    <string name="panel_open">فتح التفاصيل</string>
+    <string name="no_target">لم يتم العثور على نافذة تطبيق آخر. افتح التطبيق المراد فحصه أولاً.</string>
+    <string name="captured">تم التقاط %1$d عنصر</string>
+    <string name="capture_failed">فشل الالتقاط</string>
+    <string name="unavailable">غير متاح</string>
+
+    <string name="sec_identity">الهوية</string>
+    <string name="sec_content">المحتوى</string>
+    <string name="sec_geometry">الأبعاد والموقع</string>
+    <string name="sec_flags">الحالات</string>
+    <string name="sec_appearance">المظهر (تقديري)</string>
+    <string name="sec_hierarchy">التسلسل الهرمي</string>
+    <string name="sec_unavailable">تعذّرت قراءته</string>
+    <string name="parent">الأب</string>
+    <string name="children">الأبناء</string>
+</resources>

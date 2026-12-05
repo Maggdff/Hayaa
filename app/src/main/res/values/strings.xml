@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android UI Inspector Pro</string>
+    <string name="service_description">Reads the on-screen UI tree of the app you choose to inspect, only when you press Capture. It never reads passwords, never bypasses secure screens, and sends nothing off the device.</string>
+
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_inspector">Inspector</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="acc_enabled">Accessibility service is active</string>
+    <string name="acc_disabled">Accessibility service is not enabled</string>
+    <string name="acc_enable">Enable</string>
+    <string name="start_inspect">Start inspecting</string>
+    <string name="start_inspect_hint">Opens a floating panel. Switch to the target app, then press Capture or Pick.</string>
+    <string name="panel_ready">Floating panel is ready. Open the app you want to inspect.</string>
+    <string name="stat_captures">Saved captures</string>
+    <string name="last_capture">Latest capture</string>
+    <string name="no_captures">No captures yet</string>
+
+    <string name="apps_search">Search apps</string>
+    <string name="apps_all">All</string>
+    <string name="apps_user">User</string>
+    <string name="apps_system">System</string>
+    <string name="apps_tip">Tap an app to launch it with the inspector panel. Apps that block screenshots (secure screens) will be inspected without a screenshot, never bypassed.</string>
+
+    <string name="insp_empty">No capture selected. Start an inspection from Home or pick one from History.</string>
+    <string name="tab_preview">Preview</string>
+    <string name="tab_tree">Tree</string>
+    <string name="tab_details">Details</string>
+    <string name="show_boxes">Show all element bounds</string>
+    <string name="search_hint">Search by text, ID or class</string>
+    <string name="tap_to_select">Tap the screen preview to select an element.</string>
+    <string name="select_first">Select an element from the Preview or Tree tab.</string>
+    <string name="no_screenshot">No screenshot was saved for this capture</string>
+    <string name="screenshot_failed">Screenshot unavailable (secure screen, throttled, or Android 10 and older)</string>
+    <string name="share_failed">Export failed</string>
+
+    <string name="fmt_json">JSON</string>
+    <string name="fmt_xml">XML</string>
+    <string name="fmt_png">Screenshot (PNG)</string>
+    <string name="fmt_html">HTML report</string>
+    <string name="fmt_flutter_json">Flutter spec (JSON)</string>
+    <string name="fmt_flutter_dart">Flutter skeleton (Dart)</string>
+    <string name="fmt_report">Detailed report (Markdown)</string>
+
+    <string name="hist_title">Inspection history</string>
+    <string name="compare">Compare</string>
+    <string name="elements">elements</string>
+
+    <string name="cmp_first">First screen</string>
+    <string name="cmp_second">Second screen</string>
+    <string name="cmp_run">Compare</string>
+    <string name="cmp_added">Added</string>
+    <string name="cmp_removed">Removed</string>
+    <string name="cmp_changed">Changed</string>
+    <string name="cmp_none">No differences</string>
+    <string name="cmp_pick">Choose a capture</string>
+
+    <string name="set_title">Accessibility &amp; settings</string>
+    <string name="set_open_acc">Open Accessibility settings</string>
+    <string name="set_language">Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="set_privacy">Privacy</string>
+    <string name="privacy_text">• Nothing leaves your device.\n• Password fields and the content of editable fields are never stored (shown as redacted), and are painted over in screenshots.\n• Secure (FLAG_SECURE) screens are not bypassed.\n• The service only reads the screen when you press Capture or Pick.</string>
+    <string name="set_limits">Properties Android does not expose</string>
+    <string name="limits_text">Accessibility cannot read font family/weight, padding/margin values, corner radius, elevation, gradients or image sources. Colors are estimated from the screenshot, spacing is computed from bounds, and text size needs Android 13+. Missing values are always shown as unavailable.</string>
+
+    <string name="consent_title">Enable Accessibility access?</string>
+    <string name="consent_body">Android UI Inspector Pro needs the Accessibility service to read the UI structure (class, ID, text, bounds…) of the app you inspect, and to take a screenshot on Android 11+. Data stays on this device. You can turn it off at any time. Continue to Android settings?</string>
+    <string name="consent_continue">Continue</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="panel_capture">Capture</string>
+    <string name="panel_pick">Pick</string>
+    <string name="panel_close">✕</string>
+    <string name="panel_done">Done</string>
+    <string name="panel_open">Open details</string>
+    <string name="no_target">No other app window found. Open the app you want to inspect first.</string>
+    <string name="captured">Captured %1$d elements</string>
+    <string name="capture_failed">Capture failed</string>
+    <string name="unavailable">unavailable</string>
+
+    <string name="sec_identity">Identity</string>
+    <string name="sec_content">Content</string>
+    <string name="sec_geometry">Geometry</string>
+    <string name="sec_flags">States</string>
+    <string name="sec_appearance">Appearance (estimated)</string>
+    <string name="sec_hierarchy">Hierarchy</string>
+    <string name="sec_unavailable">Could not be read</string>
+    <string name="parent">Parent</string>
+    <string name="children">Children</string>
+</resources>
